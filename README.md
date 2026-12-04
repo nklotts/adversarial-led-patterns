@@ -3,8 +3,7 @@
 Reference implementation for the NeurIPS 2026 paper *Dynamic Physical Adversarial LED Patterns
 via Reinforcement Learning*.
 
-**[Paper](https://nklotts.github.io/adversarial-led-patterns/assets/zyryanov-lotts-neurips2026-dynamic-led-adversarial.pdf)**
-· **[Project page](https://nklotts.github.io/adversarial-led-patterns/)**
+**[Project page](https://nklotts.github.io/adversarial-led-patterns/)**
 
 Konstantin Zyryanov<sup>1</sup>, Nikita Lotts<sup>2</sup>
 <sup>1</sup>Department of Physics, Lomonosov Moscow State University ·
@@ -191,8 +190,7 @@ All three directories are ignored by git.
 
 ## License
 
-The code in this repository is released under the MIT License; see [LICENSE](LICENSE). The paper
-itself is distributed under CC BY 4.0 through OpenReview.
+The code in this repository is released under the MIT License; see [LICENSE](LICENSE).
 
 ## Intended use
 

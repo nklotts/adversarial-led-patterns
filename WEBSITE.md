@@ -12,9 +12,7 @@ docs/
 └── assets/
     ├── css/style.css
     ├── js/main.js              mobile nav, scroll spy, reveal, BibTeX copy
-    ├── img/                    figures exported from the deck + favicon
-    ├── zyryanov-lotts-neurips2026-dynamic-led-adversarial.pdf
-    └── zyryanov-lotts-neurips2026-slides.pptx
+    └── img/                    figures exported from the deck + favicon
 ```
 
 All links in the page point at `github.com/nklotts/adversarial-led-patterns`, and the canonical
@@ -130,8 +128,6 @@ A few specifics:
 - **Latent-action bars** — each `.bar` carries `style="--v:71"`, the bar width in percent.
 - **Fade-in on scroll** — add `class="reveal"` to any element. It is disabled automatically for
   visitors with `prefers-reduced-motion`.
-- **Camera-ready update** — replace the PDF in `docs/assets/` under the same filename; nothing
-  else needs touching.
 
 ---
 
